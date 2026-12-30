@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&pause=1000&color=6C63FF&center=true&vCenter=true&width=750&lines=Hey+there%2C+I%27m+Perka+Srujan+%F0%9F%91%8B;Full-Stack+Web+Developer+(MERN);Web+Developer+%40+JSKM+Technologies;Creator+of+CodeWithSrujan" alt="Hey there, I'm Perka Srujan, Full-Stack Web Developer" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&pause=1000&color=6C63FF&center=true&vCenter=true&width=750&lines=Hey+there%2C+I%27m+Perka+Srujan+%F0%9F%91%8B;Full-Stack+Web+Developer+(MERN);Web+Developer+%40+JSKM+Technologies;Creator+of+CodeWithSrujan+%E2%96%B6%EF%B8%8F;Creator+of+brocodememes+%F0%9F%93%B8" alt="Hey there, I'm Perka Srujan, Full-Stack Web Developer" />
 </p>
  
 <p align="center">
