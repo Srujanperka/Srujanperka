@@ -23,6 +23,7 @@ class PerkaSrujan:
     location   = "Hyderabad, India"
     role       = "Full-Stack Web Developer (MERN)"
     company    = "JSKM Technologies"
+    experience = "2 Years"
     education  = "B.Tech - St. Martin's Engineering College (2024)"
     building   = "Responsive, user-friendly web applications"
     creator    = "CodeWithSrujan on YouTube"
