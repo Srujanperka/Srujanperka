@@ -95,7 +95,7 @@ Static Websites · Responsive Websites · Dynamic Web Applications · JavaScript
  
 [![YouTube](https://img.shields.io/badge/CodeWithSrujan-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@CodeWithSrujanYT)
  
-**BroCode Memes:** My meme page on Instagram.
+**BroCode Memes:** My Instagram meme page, where I share tech stack humor and funny memes for developers. 😄
  
 [![Instagram](https://img.shields.io/badge/BroCode_Memes-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/_brocodememes/)
  
